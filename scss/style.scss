@@ -353,12 +353,7 @@ a {
       scroll-snap-type: x mandatory;
       gap: 14px;
       padding-bottom: 6px;
-      -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
-
-      &::-webkit-scrollbar {
-        display: none;
-      }
     }
   }
 
@@ -861,7 +856,6 @@ a {
 
   &__checkbox {
     appearance: none;
-    -webkit-appearance: none;
     width: 16px;
     height: 16px;
     cursor: pointer;
