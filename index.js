@@ -113,4 +113,26 @@ if (logoutBtn) {
     });
 }
 
+const movieLinks = document.querySelectorAll('.new-movies__link');
+
+movieLinks.forEach(link => {
+    link.addEventListener('click', (evt) => {
+        evt.preventDefault();
+        const isOpen = link.classList.contains('is-open');
+
+        movieLinks.forEach(item => item.classList.remove('is-open'));
+
+        if (!isOpen) {
+            link.classList.add('is-open');
+        }
+    });
+});
+
+document.addEventListener('click', (evt) => {
+    if (!evt.target.closest('.new-movies__link')) {
+        movieLinks.forEach(item => item.classList.remove('is-open'));
+    }
+});
+
+
 

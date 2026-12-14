@@ -384,6 +384,24 @@ a {
     @include mobile {
       border-radius: 10px;
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+
+      &::after {
+        content: "О фильме";
+        position: absolute;
+        right: 10px;
+        bottom: 10px;
+        background-color: rgba(0, 0, 0, 0.65);
+        color: $color-white;
+        font-size: 12px;
+        font-weight: 500;
+        padding: 5px 10px;
+        border-radius: 20px;
+        transition: opacity 0.2s ease;
+      }
+
+      &.is-open::after {
+        opacity: 0;
+      }
     }
 
     &:hover .new-movies__overlay {
@@ -392,6 +410,10 @@ a {
       @media (hover: none) {
         opacity: 0;
       }
+    }
+
+    &.is-open .new-movies__overlay {
+      opacity: 1;
     }
   }
 
