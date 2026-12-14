@@ -70,6 +70,10 @@ a {
   padding: 0 $container-padding;
   margin: 0 auto;
   width: 100%;
+
+  @include small-mobile {
+    padding: 0 16px;
+  }
 }
 
 .hidden {
@@ -87,8 +91,8 @@ a {
 
     @include mobile {
       flex-wrap: wrap;
-      margin-top: 20px;
-      gap: 16px;
+      margin-top: 16px;
+      gap: 14px;
     }
   }
 
@@ -96,17 +100,30 @@ a {
     display: flex;
     gap: 12px;
     align-items: center;
+
+    @include small-mobile {
+      gap: 8px;
+    }
   }
 
   &__logo-img {
     width: 36px;
     height: 36px;
+
+    @include small-mobile {
+      width: 30px;
+      height: 30px;
+    }
   }
 
   &__title {
     font-weight: 500;
     font-size: 20px;
     color: $color-text;
+
+    @include small-mobile {
+      font-size: 18px;
+    }
   }
 
   &__search {
@@ -120,7 +137,7 @@ a {
     @include mobile {
       order: 3;
       width: 100%;
-      margin-top: 0;
+      margin-top: 2px;
     }
   }
 
@@ -131,7 +148,11 @@ a {
 
     @include mobile {
       width: 100%;
-      gap: 16px;
+      gap: 12px;
+      background-color: $color-bg-card;
+      border: 1px solid #E5E5E5;
+      border-radius: 10px;
+      padding: 6px 14px;
     }
   }
 
@@ -144,6 +165,7 @@ a {
     font-family: inherit;
     color: $color-text;
     width: 320px;
+    background: transparent;
 
     &::placeholder {
       color: $color-muted;
@@ -160,6 +182,9 @@ a {
     @include mobile {
       flex: 1;
       width: auto;
+      border-bottom: none;
+      font-size: 15px;
+      padding: 6px 0;
     }
   }
 
@@ -176,6 +201,11 @@ a {
 
     &:hover {
       opacity: 0.8;
+    }
+
+    @include mobile {
+      font-size: 15px;
+      padding: 6px 4px;
     }
   }
 
@@ -196,18 +226,33 @@ a {
     &:hover {
       background-color: $color-primary-hover;
     }
+
+    @include small-mobile {
+      width: 92px;
+      height: 34px;
+      font-size: 14px;
+      border-radius: 6px;
+    }
   }
 
   &__user-panel {
     display: flex;
     align-items: center;
     gap: 16px;
+
+    @include small-mobile {
+      gap: 10px;
+    }
   }
 
   &__user-name {
     font-size: 16px;
     font-weight: 500;
     color: $color-text;
+
+    @include small-mobile {
+      font-size: 14px;
+    }
   }
 
   &__logout-btn {
@@ -219,6 +264,10 @@ a {
     &:hover {
       opacity: 0.8;
     }
+
+    @include small-mobile {
+      font-size: 14px;
+    }
   }
 }
 
@@ -228,7 +277,8 @@ a {
     margin-top: 44px;
 
     @include mobile {
-      margin-top: 28px;
+      margin-top: 22px;
+      border-bottom: 1px solid #EEEEEE;
     }
   }
 
@@ -238,6 +288,10 @@ a {
     justify-content: center;
     align-items: center;
     color: $color-text;
+
+    @include mobile {
+      gap: 28px;
+    }
   }
 
   &__switcher-btn {
@@ -255,8 +309,9 @@ a {
     }
 
     @include mobile {
-      font-size: 22px;
-      padding-bottom: 6px;
+      font-size: 20px;
+      padding-bottom: 10px;
+      margin-bottom: -1px;
     }
   }
 }
@@ -267,7 +322,7 @@ a {
     margin-top: 32px;
 
     @include mobile {
-      margin-top: 24px;
+      margin-top: 22px;
     }
   }
 
@@ -279,6 +334,7 @@ a {
 
     @include mobile {
       font-size: 20px;
+      margin-bottom: 14px;
     }
   }
 
@@ -291,13 +347,32 @@ a {
       grid-template-columns: repeat(2, 1fr);
     }
 
-    @include small-mobile {
-      grid-template-columns: 1fr;
+    @include mobile {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 14px;
+      padding-bottom: 6px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
     }
   }
 
   &__item {
     width: 100%;
+
+    @include mobile {
+      flex: 0 0 64%;
+      scroll-snap-align: start;
+    }
+
+    @include small-mobile {
+      flex: 0 0 72%;
+    }
   }
 
   &__link {
@@ -306,8 +381,17 @@ a {
     border-radius: 8px;
     overflow: hidden;
 
+    @include mobile {
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+
     &:hover .new-movies__overlay {
       opacity: 1;
+
+      @media (hover: none) {
+        opacity: 0;
+      }
     }
   }
 
@@ -344,7 +428,8 @@ a {
     color: $color-text;
 
     @include mobile {
-      font-size: 17px;
+      font-size: 15px;
+      line-height: 1.35;
       margin-top: 10px;
     }
   }
@@ -354,6 +439,10 @@ a {
 .genres {
   margin-top: 32px;
 
+  @include mobile {
+    margin-top: 24px;
+  }
+
   &__title {
     font-size: 24px;
     font-weight: 500;
@@ -362,6 +451,7 @@ a {
 
     @include mobile {
       font-size: 20px;
+      margin-bottom: 14px;
     }
   }
 
@@ -387,7 +477,12 @@ a {
     align-items: center;
     border-radius: 6px;
     overflow: hidden;
-    transition: opacity 0.2s ease;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+
+    @include mobile {
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
 
     &:hover {
       opacity: 0.9;
@@ -411,7 +506,7 @@ a {
     transform: translate(-50%, -62%);
 
     @include small-mobile {
-      font-size: 38px;
+      font-size: 36px;
     }
   }
 
@@ -425,7 +520,7 @@ a {
     transform: translateX(-50%);
 
     @include small-mobile {
-      font-size: 16px;
+      font-size: 15px;
       bottom: 14px;
     }
   }
@@ -435,12 +530,20 @@ a {
 .channels {
   &__section {
     margin-top: 32px;
+
+    @include mobile {
+      margin-top: 22px;
+    }
   }
 
   &__list {
     display: flex;
     flex-direction: column;
     gap: 16px;
+
+    @include mobile {
+      gap: 14px;
+    }
   }
 
   &__card {
@@ -454,9 +557,11 @@ a {
 
     @include mobile {
       flex-direction: column;
-      align-items: flex-start;
-      padding: 20px;
-      gap: 16px;
+      align-items: stretch;
+      padding: 16px;
+      gap: 14px;
+      border-radius: 12px;
+      border: 1px solid #EBEBEB;
     }
   }
 
@@ -474,8 +579,11 @@ a {
     }
 
     @include mobile {
-      width: auto;
+      width: 100%;
       margin-right: 0;
+      justify-content: flex-start;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #E8E8E8;
     }
   }
 
@@ -483,6 +591,11 @@ a {
     max-width: 140px;
     height: auto;
     object-fit: contain;
+
+    @include mobile {
+      max-width: 110px;
+      max-height: 40px;
+    }
   }
 
   &__content-box {
@@ -494,12 +607,21 @@ a {
     font-weight: 500;
     color: $color-text;
     margin-bottom: 14px;
+
+    @include mobile {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
   }
 
   &__schedule {
     display: flex;
     flex-direction: column;
     gap: 12px;
+
+    @include mobile {
+      gap: 8px;
+    }
   }
 
   &__schedule-item {
@@ -509,6 +631,13 @@ a {
     gap: 16px;
     font-size: 16px;
     font-weight: 400;
+
+    @include mobile {
+      grid-template-columns: 46px 1fr;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.4;
+    }
 
     &--active {
       .channels__text {
@@ -541,7 +670,8 @@ a {
   background-color: $color-bg-light;
 
   @include mobile {
-    margin-top: 48px;
+    margin-top: 40px;
+    padding: 24px 0;
   }
 
   .container {
@@ -552,7 +682,14 @@ a {
     @include mobile {
       flex-direction: column;
       align-items: flex-start;
-      gap: 20px;
+      gap: 16px;
+    }
+  }
+
+  &__logo-img {
+    @include mobile {
+      width: 30px;
+      height: auto;
     }
   }
 
@@ -562,6 +699,11 @@ a {
     line-height: 19px;
     color: $color-text;
     margin-bottom: 6px;
+
+    @include mobile {
+      font-size: 14px;
+      line-height: 1.45;
+    }
   }
 }
 
@@ -571,6 +713,10 @@ a {
   font-size: 16px;
   font-weight: 500;
   color: $color-link;
+
+  @include mobile {
+    font-size: 14px;
+  }
 }
 
 // Модальное окно
@@ -633,7 +779,8 @@ a {
     @include small-mobile {
       max-width: calc(100% - 32px);
       padding: 28px 24px;
-      min-height: 360px;
+      min-height: auto;
+      border-radius: 12px;
     }
   }
 
@@ -643,6 +790,11 @@ a {
     color: $color-text;
     margin-bottom: 24px;
     text-align: center;
+
+    @include small-mobile {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
   }
 
   &__form {
@@ -656,6 +808,10 @@ a {
   &__field {
     width: 100%;
     margin-bottom: 24px;
+
+    @include small-mobile {
+      margin-bottom: 20px;
+    }
   }
 
   &__input {
@@ -745,6 +901,12 @@ a {
 
     &:hover {
       background-color: $color-primary-hover;
+    }
+
+    @include small-mobile {
+      width: 100%;
+      height: 42px;
+      border-radius: 8px;
     }
   }
 }
