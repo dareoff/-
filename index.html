@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Movies</title>
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header__logo">
+            <img src="./icons/logo.svg" alt="" class="header__logo-img">
+            <h1 class="header__title">
+                Видеосервис
+            </h1>
+        </div>
+        <div class="header__search">
+            <form class="header__search-form">
+                <input type="text" class="header__search-input" placeholder="Поиск...">
+                <button type="submit" class="header__search-button">Найти</button>
+            </form>
+        </div>
+        <div class="header__enter">
+            <a href="#" class="header__enter-btn" id="login-open-btn">Войти</a>
+            <div class="header__user-panel hidden" id="user-panel">
+                <span class="header__user-name" id="user-name">Вадим Г.</span>
+                <a href="#" class="header__logout-btn" id="logout-btn">Выйти</a>
+            </div>
+        </div>
+    </div>
+</header>
+<main>
+    <div class="container">
+        <nav class="nav__switch">
+            <ul class="nav__list">
+                <li class="nav__list-item">
+                    <a href="#" class="nav__switcher-btn is-active" data-tab="movies">Фильмы</a>
+                </li>
+                <li class="nav__list-item">
+                    <a href="#" class="nav__switcher-btn" data-tab="channels">Телеканалы</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div id="movies-content" class="tab-content">
+            <section class="new-movies__section">
+                <h2 class="new-movies__title">
+                    🔥 Новинки
+                </h2>
+                <div class="new-movies__cards">
+                    <ul class="new-movies__list">
+                        <li class="new-movies__item">
+                            <a href="#" class="new-movies__link">
+                                <img src="./img/new-movie.png" alt="Мульт в кино. Выпуск №103" class="new-movies-img">
+                                <span class="new-movies__overlay">
+                                    <span class="new-movies__overlay-text">Сборник лучших российских мультфильмов для всей семьи: новые серии любимых героев и весёлые приключения на большом экране.</span>
+                                </span>
+                            </a>
+                            <p class="new-movies__desc">Мульт в кино. Выпуск №103. Некогда грустить!</p>
+                        </li>
+                        <li class="new-movies__item">
+                            <a href="#" class="new-movies__link">
+                                <img src="./img/new-movie2.png" alt="Новый Бэтмен" class="new-movies-img">
+                                <span class="new-movies__overlay">
+                                    <span class="new-movies__overlay-text">После двух лет поисков правосудия на улицах Готэма Бэтмен сталкивается с новым таинственным врагом, бросающим вызов всему городу.</span>
+                                </span>
+                            </a>
+                            <p class="new-movies__desc">Новый Бэтмен</p>
+                        </li>
+                        <li class="new-movies__item">
+                            <a href="#" class="new-movies__link">
+                                <img src="./img/new-movie3.png" alt="Однажды... в Голливуде" class="new-movies-img">
+                                <span class="new-movies__overlay">
+                                    <span class="new-movies__overlay-text">Фильм повествует о череде событий, произошедших в Голливуде в 1969 году, на закате его «золотого века». Известный актер Рик Далтон и его дублер Клифф Бут пытаются найти свое место в стремительно меняющемся мире киноиндустрии.</span>
+                                </span>
+                            </a>
+                            <p class="new-movies__desc">Однажды... в Голливуде</p>
+                        </li>
+                        <li class="new-movies__item">
+                            <a href="#" class="new-movies__link">
+                                <img src="./img/new-movie4.png" alt="Стриптизёрши" class="new-movies-img">
+                                <span class="new-movies__overlay">
+                                    <span class="new-movies__overlay-text">История смелых и предприимчивых танцовщиц элитного клуба, решивших объединиться и провернуть дерзкую аферу против богатых клиентов с Уолл-стрит.</span>
+                                </span>
+                            </a>
+                            <p class="new-movies__desc">Стриптизёрши</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <section class="genres">
+                <h2 class="genres__title">Жанры</h2>
+                <div class="genres__cards">
+                    <ul class="genres__list">
+                        <li class="genres__item">
+                            <a href="" class="genres__link">
+                                <img src="./img/genre1.png" alt="" class="genres-img">
+                                <p class="genres__smile">😁</p>
+                                <p class="genres__desc">Комедии</p>
+                            </a>
+                        </li>
+                        <li class="genres__item">
+                            <a href="" class="genres__link">
+                                <img src="./img/genre2.png" alt="" class="genres-img">
+                                <p class="genres__smile">😭</p>
+                                <p class="genres__desc">Драмы</p>
+                            </a>
+                        </li>
+                        <li class="genres__item">
+                            <a href="" class="genres__link">
+                                <img src="./img/genre3.png" alt="" class="genres-img">
+                                <p class="genres__smile">👽</p>
+                                <p class="genres__desc">Фантастика</p>
+                            </a>
+                        </li>
+                        <li class="genres__item">
+                            <a href="" class="genres__link">
+                                <img src="./img/genre4.png" alt="" class="genres-img">
+                                <p class="genres__smile">👻</p>
+                                <p class="genres__desc">Ужасы</p>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <div id="channels-content" class="tab-content hidden">
+            <section class="channels__section">
+                <div class="channels__list">
+
+                    <div class="channels__card">
+                        <div class="channels__logo-box">
+                            <img src="./img/first-chanell.svg" alt="Первый канал" class="channels__logo-img">
+                        </div>
+                        <div class="channels__content-box">
+                            <h3 class="channels__title">Первый канал</h3>
+                            <ul class="channels__schedule">
+                                <li class="channels__schedule-item channels__schedule-item--active">
+                                    <span class="channels__time-prime">13:00</span>
+                                    <span class="channels__text">Новости (с субтитрами)</span>
+                                </li>
+                                <li class="channels__schedule-item">
+                                    <span class="channels__time">14:00</span>
+                                    <span class="channels__text">Давай поженимся</span>
+                                </li>
+                                <li class="channels__schedule-item">
+                                    <span class="channels__time">15:00</span>
+                                    <span class="channels__text">Другие новости</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="channels__card">
+                        <div class="channels__logo-box">
+                            <img src="./img/2x2-chanell.svg" alt="2x2" class="channels__logo-img">
+                        </div>
+                        <div class="channels__content-box">
+                            <h3 class="channels__title">2x2</h3>
+                            <ul class="channels__schedule">
+                                <li class="channels__schedule-item channels__schedule-item--active">
+                                    <span class="channels__time-prime">13:00</span>
+                                    <span class="channels__text">МУЛЬТ ТВ. Сезон 4, 7 серия</span>
+                                </li>
+                                <li class="channels__schedule-item">
+                                    <span class="channels__time">14:00</span>
+                                    <span class="channels__text">ПОДОЗРИТЕЛЬНАЯ СОВА. Сезон 7, 7 серия</span>
+                                </li>
+                                <li class="channels__schedule-item">
+                                    <span class="channels__time">15:00</span>
+                                    <span class="channels__text">БУРДАШЕВ. Сезон 1, 20 серия</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="channels__card">
+                        <div class="channels__logo-box">
+                            <img src="./img/RBK-chanell.svg" alt="РБК" class="channels__logo-img">
+                        </div>
+                        <div class="channels__content-box">
+                            <h3 class="channels__title">РБК</h3>
+                            <ul class="channels__schedule">
+                                <li class="channels__schedule-item channels__schedule-item--active">
+                                    <span class="channels__time-prime">13:00</span>
+                                    <span class="channels__text">ДЕНЬ. Горючая смесь: как бороться с суррогатом на АЗС</span>
+                                </li>
+                                <li class="channels__schedule-item">
+                                    <span class="channels__time">14:00</span>
+                                    <span class="channels__text">ДЕНЬ. Главные темы</span>
+                                </li>
+                                <li class="channels__schedule-item">
+                                    <span class="channels__time">15:00</span>
+                                    <span class="channels__text">Главные новости</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="channels__card">
+                        <div class="channels__logo-box">
+                            <img src="./img/amedia-chanell.svg" alt="AMEDIA PREMIUM" class="channels__logo-img">
+                        </div>
+                        <div class="channels__content-box">
+                            <h3 class="channels__title">AMEDIA PREMIUM</h3>
+                            <ul class="channels__schedule">
+                                <li class="channels__schedule-item channels__schedule-item--active">
+                                    <span class="channels__time-prime">13:00</span>
+                                    <span class="channels__text">Клиент всегда мёртв</span>
+                                </li>
+                                <li class="channels__schedule-item">
+                                    <span class="channels__time">14:00</span>
+                                    <span class="channels__text">Голодные игры: Сойка-пересмешница. Часть I</span>
+                                </li>
+                                <li class="channels__schedule-item">
+                                    <span class="channels__time">15:00</span>
+                                    <span class="channels__text">Секс в большом городе</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </div>
+</main>
+<footer class="footer">
+    <div class="container">
+        <div class="footer__logo">
+            <img src="./icons/footer__logo.svg" alt="" class="footer__logo-img">
+        </div>
+        <div class="footer__text">
+            <p class="footer__info">426057, Россия, Удмуртская Республика, г. Ижевск, ул. Карла Маркса, 246 (ДК «Металлург»)</p>
+            <p class="footer__info">+7 (3412) 93-88-61, 43-29-29</p>
+            <a href="#" class="web__link">htc-cs.ru</a>
+        </div>
+    </div>
+</footer>
+
+<div class="modal hidden" id="login-modal">
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__content">
+        <h2 class="modal__title">Вход</h2>
+        <form class="modal__form" id="login-form">
+            <div class="modal__field">
+                <input type="text" class="modal__input" id="login-input" placeholder="Логин" required>
+            </div>
+            <div class="modal__field">
+                <input type="password" class="modal__input" id="password-input" placeholder="Пароль" required>
+            </div>
+            <div class="modal__checkbox-group">
+                <input type="checkbox" id="remember-me" class="modal__checkbox">
+                <label for="remember-me" class="modal__label">Запомнить</label>
+            </div>
+
+            <div class="modal__message" id="modal-message"></div>
+
+            <button type="submit" class="modal__submit-btn">Войти</button>
+        </form>
+    </div>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
